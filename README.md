@@ -27,9 +27,9 @@ A knowledge graph where you and your AI agents work on the same canvas. Every AI
 - **Hardened for production:** SSRF protection, per-route CSP, rate limiting, auth checked on every route.
 - **Self-hosted end to end:** my own Linux servers behind Cloudflare (WAF, DDoS protection), with the origin closed to everything else.
 - **Ready to fail:** nightly cross-server backups with tested restores, uptime alerting.
-- **Part of a bigger system:** one of 5 production systems under one sign-in.
+- **Part of a bigger system:** one of 5 production systems under one sign-in, with Stripe billing.
 
-`Next.js` `Postgres` `pgvector` `MCP` `Docker` `Cloudflare`
+`Next.js` `Postgres` `pgvector` `MCP` `Stripe` `Docker` `Cloudflare`
 
 ### Visual Activity, at Visualnet
 
