@@ -19,8 +19,27 @@ The product code is private, so this page shows how I work.
 
 ## What I work on
 
-- **[Corlecti Map](https://map.corlecti.com)**, my own product: a knowledge graph where people and AI agents work side by side, and every AI change can be seen and undone. Any AI assistant can connect through its MCP server (~50 tools). Next.js, TypeScript, Postgres.
-- **Visual Activity** at Visualnet: a 10-year-old PHP/Symfony platform that cultural centers run on. I took it over with no docs, re-architected it without breaking production, and built its React Native app.
+### [Corlecti Map](https://map.corlecti.com)
+
+A knowledge graph where you and your AI agents work on the same canvas. Every AI change is logged and can be rolled back.
+
+- **Open to any AI assistant:** MCP server with ~50 tools, OAuth with PKCE, hashed tokens.
+- **Hardened for production:** SSRF protection, per-route CSP, rate limiting, auth checked on every route.
+- **Self-hosted end to end:** my own Linux servers behind Cloudflare (WAF, DDoS protection), with the origin closed to everything else.
+- **Ready to fail:** nightly cross-server backups with tested restores, uptime alerting.
+- **Part of a bigger system:** one of 5 production systems under one sign-in.
+
+`Next.js` `Postgres` `pgvector` `MCP` `Docker` `Cloudflare`
+
+### Visual Activity, at Visualnet
+
+A 10-year-old platform that cultural centers run on: classes, instructors, payments, analytics.
+
+- **Rebuilt while running:** took it over with no docs and re-architected it without breaking production.
+- **From days to minutes:** an agent-driven workflow takes a ticket from Asana to deploy.
+- **Mobile app end to end:** a new API layer and the React Native client.
+
+`PHP` `Symfony` `React Native` `CI/CD`
 
 ## Live numbers
 
