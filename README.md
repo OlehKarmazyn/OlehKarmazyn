@@ -10,13 +10,7 @@ The product code is private, so this page shows how I work.
 
 ## How I ship with agents
 
-```mermaid
-flowchart LR
-    A["I write the brief"] --> B["A fresh agent builds it<br/>in an isolated workspace"]
-    B --> C["Another agent<br/>tries to break it"]
-    C -- "found a defect" --> B
-    C -- "holds up" --> D["Merge"]
-```
+<picture><source media="(prefers-color-scheme: dark)" srcset="agents-dark.svg"><img src="agents-light.svg" width="100%" alt="Brief, build, break, merge. If the checking agent finds a defect, the task goes back to build. If it holds up, it is merged."></picture>
 
 - **No agent grades its own work.** The one that checks never wrote the code.
 - **The checker's job is to break the result.** On Corlecti Map it caught 443 defects before merge.
