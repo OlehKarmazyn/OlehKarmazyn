@@ -1,15 +1,43 @@
-![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
-## Oleh Karmazyn — Product-Focused Software Engineer <br>
-Driven <b>software engineer</b> with a passion for crafting innovative solutions.
+# Oleh Karmazyn
 
-* 🌍  Based in Poland
-* ✉️  You can contact me at [oleh.karmazyn.pl@gmail.com](mailto:oleh.karmazyn.pl@gmail.com)
-* 🤝  Оpen to collaborating on innovative projects
+**AI & Product Engineer · Full-stack**
 
-<a href="https://map.corlecti.com/p/cf0tjeBfHhRX"><picture><source media="(prefers-color-scheme: dark)" srcset="https://map.corlecti.com/p/cf0tjeBfHhRX/card.svg?theme=dark"><img src="https://map.corlecti.com/p/cf0tjeBfHhRX/card.svg?theme=light" alt="Corlecti — Products and Directions"></picture></a>
+I build products with AI agents that can work for days on their own and check each other before merge.
 
-<a href="https://map.corlecti.com/p/8THW5lF7XKLI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=dark&amp;block=cb79db8f-b075-4036-b86a-7e965874fa64"><img src="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=light&amp;block=cb79db8f-b075-4036-b86a-7e965874fa64" alt="Activity by day"></picture></a>
+June to December 2026: **1,340 merged tasks, only 5 rolled back, 42,000+ automated tests.**
 
-<a href="https://map.corlecti.com/p/8THW5lF7XKLI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=dark&amp;block=4a37e38b-d4f4-4f44-acbb-101cf31a7707"><img src="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=light&amp;block=4a37e38b-d4f4-4f44-acbb-101cf31a7707" alt="Usage by day"></picture></a>
+The product code is private, so this page shows how I work.
 
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+## How I ship with agents
+
+```mermaid
+flowchart LR
+    A["I write the brief"] --> B["A fresh agent builds it<br/>in an isolated workspace"]
+    B --> C["Another agent<br/>tries to break it"]
+    C -- "found a defect" --> B
+    C -- "holds up" --> D["Merge"]
+```
+
+- **No agent grades its own work.** The one that checks never wrote the code.
+- **The checker's job is to break the result.** On Corlecti Map it caught 443 defects before merge.
+- **The rules live in code.** Strict TypeScript and 20 custom ESLint rules: auth on every route, access only to your own data, safe SQL.
+- **I decide what gets built and why,** and I make the final call.
+
+## What I work on
+
+- **[Corlecti Map](https://map.corlecti.com)**, my own product: a knowledge graph where people and AI agents work side by side, and every AI change can be seen and undone. Any AI assistant can connect through its MCP server (~50 tools). Next.js, TypeScript, Postgres.
+- **Visual Activity** at Visualnet: a 10-year-old PHP/Symfony platform that cultural centers run on. I took it over with no docs, re-architected it without breaking production, and built its React Native app.
+
+## Live numbers
+
+My AI usage, updated from my own logs and drawn by Corlecti Map.
+
+<a href="https://map.corlecti.com/p/8THW5lF7XKLI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=dark&amp;block=cb79db8f-b075-4036-b86a-7e965874fa64"><img src="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=light&amp;block=cb79db8f-b075-4036-b86a-7e965874fa64" alt="Activity by month"></picture></a>
+
+<a href="https://map.corlecti.com/p/8THW5lF7XKLI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=dark&amp;block=4a37e38b-d4f4-4f44-acbb-101cf31a7707"><img src="https://map.corlecti.com/p/8THW5lF7XKLI/card.svg?theme=light&amp;block=4a37e38b-d4f4-4f44-acbb-101cf31a7707" alt="Usage by month"></picture></a>
+
+## Contact
+
+Katowice, Poland
+
+[LinkedIn](https://linkedin.com/in/oleh-karmazyn) · [oleh.karmazyn.pl@gmail.com](mailto:oleh.karmazyn.pl@gmail.com)
