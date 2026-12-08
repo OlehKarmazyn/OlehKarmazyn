@@ -15,6 +15,7 @@ The product code is private, so this page shows how I work.
 - **No agent grades its own work.** The one that checks never wrote the code.
 - **The checker's job is to break the result.** On Corlecti Map it caught 443 defects before merge.
 - **The rules live in code.** Strict TypeScript and 20 custom ESLint rules: auth on every route, access only to your own data, safe SQL.
+- **Evals pick the model.** 3 frontier models, 108 trials, one blind judge. The best pass rate per dollar went to production.
 - **I decide what gets built and why,** and I make the final call.
 
 ## What I work on
