@@ -27,7 +27,7 @@ The skill files stay private. This is their shape:
 
 The first commit of Stage, a desktop engine, is the raw idea itself. 13 December 2026:
 
-| | |
+| Time | Commit |
 |---|---|
 | 01:03 | raw idea for the living desktop engine |
 | 02:05 | a program map with 23 cards |
