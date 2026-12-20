@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="From a raw idea to a merged change: scouts gather facts and the idea is written up, a second agent attacks it, it becomes a brief, several builders work in parallel, a fresh agent tries to break each result, and a defect sends the work back before it is merged. The owner sets the direction, approves the plan and accepts the result.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:16px;font-weight:600}.c{font-size:12.5px}.o{font-size:11.5px;font-weight:600}.l{font-size:12px;font-weight:600}@media(prefers-reduced-motion:reduce){.tok,.bar{display:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect width="960" height="300" rx="12" fill="#f6f8fa"/>
+<path d="M140 120H168" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M290 120H318" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M440 120C470 120 470 72 498 72" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M620 72C650 72 650 120 678 120" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M440 120C470 120 470 120 498 120" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M620 120C650 120 650 120 678 120" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M440 120C470 120 470 168 498 168" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M620 168C650 168 650 120 678 120" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M800 120H823" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<path d="M730 148C722 214 650 214 624 176" fill="none" stroke="#cf222e" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#r)"/>
+<text class="l" x="700" y="226" text-anchor="middle" fill="#cf222e">defect → fix</text>
+<rect x="20" y="92" width="120" height="56" rx="9" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5">
+</rect>
+<text class="t" x="80.0" y="120.0" text-anchor="middle" fill="#1f2328">Raw idea</text>
+<rect id="attack" x="170" y="92" width="120" height="56" rx="9" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5">
+<animate attributeName="stroke" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.2000;0.2200;0.2700;0.3100;1.0000" values="#d1d9e0;#d1d9e0;#cf222e;#1a7f37;#d1d9e0;#d1d9e0" calcMode="discrete"/>
+</rect>
+<text class="t" x="230.0" y="120.0" text-anchor="middle" fill="#1f2328">Attack</text>
+<rect x="320" y="92" width="120" height="56" rx="9" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5">
+</rect>
+<text class="t" x="380.0" y="120.0" text-anchor="middle" fill="#1f2328">Brief</text>
+<rect x="500" y="55" width="120" height="34" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<rect class="bar" x="501" y="56" width="0" height="32" rx="7" fill="#0969da22"><animate attributeName="width" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4500;0.5800;0.9700;0.9900;1.0000" values="0;0;118;118;0;0"/></rect>
+<text class="c" x="560" y="76.5" text-anchor="middle" fill="#1f2328">builder 1</text>
+<rect x="500" y="103" width="120" height="34" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<rect class="bar" x="501" y="104" width="0" height="32" rx="7" fill="#0969da22"><animate attributeName="width" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4500;0.5800;0.9700;0.9900;1.0000" values="0;0;118;118;0;0"/></rect>
+<text class="c" x="560" y="124.5" text-anchor="middle" fill="#1f2328">builder 2</text>
+<rect x="500" y="151" width="120" height="34" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<rect class="bar" x="501" y="152" width="0" height="32" rx="7" fill="#0969da22"><animate attributeName="width" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4500;0.5800;0.7600;0.7800;0.8400;0.9700;0.9900;1.0000" values="0;0;118;118;0;118;118;0;0"/></rect>
+<text class="c" x="560" y="172.5" text-anchor="middle" fill="#1f2328">builder 3</text>
+<rect x="680" y="92" width="120" height="56" rx="9" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5">
+</rect>
+<text class="t" x="740.0" y="120.0" text-anchor="middle" fill="#1f2328">Break</text>
+<rect x="825" y="92" width="120" height="56" rx="9" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5">
+</rect>
+<text class="t" x="885.0" y="120.0" text-anchor="middle" fill="#1f2328">Merge</text>
+<rect x="13.400000000000006" y="44" width="133.2" height="22" rx="11" fill="none" stroke="#9a6700" stroke-width="1.2"/>
+<text class="o" x="80" y="59" text-anchor="middle" fill="#9a6700">owner: direction</text>
+<path d="M80 66V88" stroke="#9a6700" stroke-width="1.2" stroke-dasharray="2 3"/>
+<rect x="317.0" y="44" width="126.0" height="22" rx="11" fill="none" stroke="#9a6700" stroke-width="1.2"/>
+<text class="o" x="380" y="59" text-anchor="middle" fill="#9a6700">owner: approves</text>
+<path d="M380 66V88" stroke="#9a6700" stroke-width="1.2" stroke-dasharray="2 3"/>
+<rect x="825.6" y="44" width="118.8" height="22" rx="11" fill="none" stroke="#9a6700" stroke-width="1.2"/>
+<text class="o" x="885" y="59" text-anchor="middle" fill="#9a6700">owner: accepts</text>
+<path d="M885 66V88" stroke="#9a6700" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text class="c" x="80" y="256" text-anchor="middle" fill="#59636e">scouts gather facts,</text>
+<text class="c" x="80" y="273" text-anchor="middle" fill="#59636e">the author writes it</text>
+<text class="c" x="230" y="256" text-anchor="middle" fill="#59636e">a second agent</text>
+<text class="c" x="230" y="273" text-anchor="middle" fill="#59636e">tries to refute it</text>
+<text class="c" x="380" y="256" text-anchor="middle" fill="#59636e">a spec, or a map</text>
+<text class="c" x="380" y="273" text-anchor="middle" fill="#59636e">of cards</text>
+<text class="c" x="560" y="256" text-anchor="middle" fill="#59636e">parallel worktrees,</text>
+<text class="c" x="560" y="273" text-anchor="middle" fill="#59636e">failing test first</text>
+<text class="c" x="740" y="256" text-anchor="middle" fill="#59636e">a fresh agent tries to</text>
+<text class="c" x="740" y="273" text-anchor="middle" fill="#59636e">prove it isn't done</text>
+<text class="c" x="885" y="256" text-anchor="middle" fill="#59636e">one at a time,</text>
+<text class="c" x="885" y="273" text-anchor="middle" fill="#59636e">into main</text>
+<circle class="tok" r="7" cx="80" cy="135" fill="#0969da" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1400;0.1900;0.2900;0.3400;0.4000;1.0000" values="80;80;230;230;380;380;380"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;1.0000" values="135;135"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.4000;0.4100;1.0000" values="0;1;1;0;0"/></circle>
+<circle class="tok" r="4" cx="80" cy="135" fill="#59636e" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0700;0.1200;1.0000" values="80;80;34;80;80"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0700;0.1200;1.0000" values="135;135;79;135;135"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0300;0.1200;0.1300;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="4" cx="80" cy="135" fill="#59636e" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0700;0.1200;1.0000" values="80;80;80;80;80"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0700;0.1200;1.0000" values="135;135;229;135;135"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0300;0.1200;0.1300;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="4" cx="80" cy="135" fill="#59636e" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0700;0.1200;1.0000" values="80;80;126;80;80"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0700;0.1200;1.0000" values="135;135;79;135;135"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.0200;0.0300;0.1200;0.1300;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="4" cx="230" cy="50" fill="#cf222e" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1900;1.0000" values="230;230;230"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1900;0.2300;1.0000" values="50;50;135;135"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1900;0.2000;0.2300;0.2400;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="4" cx="230" cy="190" fill="#cf222e" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1900;1.0000" values="230;230;230"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1900;0.2300;1.0000" values="190;190;135;135"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.1900;0.2000;0.2300;0.2400;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="6" cx="440" cy="135" fill="#0969da" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4500;0.5800;0.6200;0.6900;1.0000" values="440;440;500;620;690;860;860"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4500;0.5800;0.6200;0.6900;1.0000" values="135;135;72;72;135;135;135"/><animate attributeName="fill" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.6500;1.0000" values="#0969da;#0969da;#1a7f37;#1a7f37" calcMode="discrete"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4100;0.9700;0.9900;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="6" cx="440" cy="135" fill="#0969da" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4500;0.5800;0.6600;0.7300;1.0000" values="440;440;500;620;700;880;880"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4500;0.5800;0.6600;0.7300;1.0000" values="135;135;120;120;135;135;135"/><animate attributeName="fill" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.6900;1.0000" values="#0969da;#0969da;#1a7f37;#1a7f37" calcMode="discrete"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4100;0.9700;0.9900;1.0000" values="0;0;1;1;0;0"/></circle>
+<circle class="tok" r="6" cx="440" cy="135" fill="#0969da" opacity="0"><animate attributeName="cx" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4500;0.5800;0.7000;0.7600;0.7800;0.8400;0.8800;0.9400;1.0000" values="440;440;500;620;710;624;500;620;720;900;900"/><animate attributeName="cy" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4500;0.5800;0.7000;0.7600;0.7800;0.8800;0.9400;1.0000" values="135;135;168;168;135;176;168;135;135;135"/><animate attributeName="fill" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.7150;0.7800;0.9000;1.0000" values="#0969da;#0969da;#cf222e;#0969da;#1a7f37;#1a7f37" calcMode="discrete"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4100;0.9700;0.9900;1.0000" values="0;0;1;1;0;0"/></circle>
+</svg>
