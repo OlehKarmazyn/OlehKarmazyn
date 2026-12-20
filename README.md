@@ -9,7 +9,7 @@ Product engineer in Katowice. Most of the code in these repositories is written 
 - **An idea is written down before anything is built.** Small-model scout agents collect facts from the code, each with a file path. The idea keeps three things apart: what was said, what was seen, what is proposed. Then a second agent tries to refute it. "Don't build this" is an allowed answer.
 - **The brief is written against the code as it is today.** A small task gets one brief. A large one becomes a map of cards, and each card turns into a brief just before it runs, so it never describes code that doesn't exist yet.
 - **Builders run in parallel**, each in its own worktree, starting from a failing test.
-- **The agent that wrote the code never checks it.** A fresh agent reads the brief and the diff and tries to show the work isn't done. A defect comes back as a failing test and a fix. If it survives two rounds, a person decides.
+- **The agent that wrote the code never checks it.** A fresh agent reads the brief and the diff and tries to show the work isn't done. A defect comes back as a failing test and a fix. If the defect survives two rounds, a person decides.
 - **Merges go in one at a time.** A problem spotted outside the task doesn't get fixed on the side: it goes into a shared inbox of findings, and the repository that owns it picks it up.
 
 ### The two skills behind the first steps
