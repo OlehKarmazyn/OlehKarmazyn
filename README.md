@@ -1,8 +1,6 @@
 # Oleh Karmazyn
 
-Product engineer in Katowice. Most of the code in these repositories is written by AI agents. This page is about the part that isn't: how a half-formed idea becomes work an agent can build, and how the result gets checked before it lands. Most of the repositories are private.
-
-Day job: Visual Activity at Visualnet, a platform cultural centers in Poland run on.
+Product engineer at Visualnet, Katowice. Most of the code in these repositories is written by AI agents. This page is about the part that isn't: how a half-formed idea becomes work an agent can build, and how the result gets checked before it lands. Most of the repositories are private.
 
 ## From a raw idea to a merged change
 
