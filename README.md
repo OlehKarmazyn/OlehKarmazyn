@@ -11,7 +11,6 @@ Product engineer in Katowice. Most of the code in these repositories is written 
 - **Builders run in parallel**, each in its own worktree, starting from a failing test.
 - **The agent that wrote the code never checks it.** A fresh agent reads the brief and the diff and tries to show the work isn't done. A defect comes back as a failing test and a fix. If it survives two rounds, a person decides.
 - **Merges go in one at a time.** A problem spotted outside the task doesn't get fixed on the side: it goes into a shared inbox of findings, and the repository that owns it picks it up.
-- **A person** sets the direction, approves the plan and accepts the result.
 
 ### The two skills behind the first steps
 
@@ -38,7 +37,7 @@ Six days later: 48k lines of code and 44k of tests. The repository is private, s
 
 ## The projects
 
-They talk to each other. Seven of them expose an MCP server, others call those servers, and agents in any of them can file a finding into one shared inbox.
+Most of them started as something missing from another. They talk to each other: seven expose an MCP server, others call those servers, and agents in any of them can file a finding into one shared inbox.
 
 | Project | What it is | Since | Code | Tests |
 |---|---|---|---|---|
@@ -51,11 +50,16 @@ They talk to each other. Seven of them expose an MCP server, others call those s
 | Corlecti Time | a time tracker where every action is also an MCP tool | Sep 2026 | 38k | 27k |
 | Corlecti Lab | a bench that picks models by running real tasks, with a blind judge | Nov 2026 | 12k | 14k |
 
-Lines are counted on 20 Dec 2026 over tracked files only (`git ls-files`; ts, tsx, js, py, sql, css, html). Test files and test folders are counted separately, and generated folders are left out.
+Lines are counted on 20 Dec 2026 over tracked files only (`git ls-files`; ts, tsx, js, py, sql, css, html). Test files and test folders are counted separately, and generated folders are left out. Commits aren't counted: when every green step is its own commit, the number says more about the agents than about the work.
 
 ## Elsewhere
 
-**Visual Activity, at Visualnet**: a ten-year-old platform that cultural centers run on. Taken over with no docs, rebuilt without going offline, then given a mobile app.
+**Visual Activity, at Visualnet**: a ten-year-old PHP/Symfony platform that cultural centers run on every day: classes, enrolment, payments, invoices, attendance, reports.
+
+- Taken over with no documentation and rebuilt underneath the people using it, without going offline.
+- A mobile app on top, from a new API to the React Native client: parents and teachers sign up, pay, check the calendar and get notified.
+- The invoicing module, built end to end.
+- The ticket process had fallen apart, so it was rebuilt around agents: from Asana straight to a dev server, and most tickets now close in minutes instead of days.
 
 ## Live usage
 
