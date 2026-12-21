@@ -14,8 +14,6 @@ Product engineer in Katowice. Most of the code in these repositories is written 
 
 ### The two skills behind the first steps
 
-Their shape:
-
 | | Raw idea | Brief |
 |---|---|---|
 | **In** | a conversation, or a bare task | a task, or a raw idea |
@@ -41,7 +39,7 @@ Most of them started as something missing from another. They talk to each other:
 
 | Project | What it is | Since | Code | Tests |
 |---|---|---|---|---|
-| [Corlecti Map](https://map.corlecti.com) | a canvas for notes where people and agents work side by side; open to any AI client over MCP | Jun 2026 | 457k | 376k |
+| [Corlecti Map](https://map.corlecti.com) | a knowledge map where people and agents work side by side; open to any AI client over MCP | Jun 2026 | 457k | 376k |
 | Cockpit | a canvas for agent sessions on two machines | Dec 2026 | 85k | 89k |
 | Corlecti Flow | a small backend an AI chat can build for you: data, tasks, triggers | Mar 2026 | 62k | 112k |
 | Corlecti Talk | a speech trainer: read, say it, hear it, say it again | Aug 2026 | 54k | 19k |
